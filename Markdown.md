@@ -110,7 +110,7 @@ Tässä
 Näistä pakollinen on vain `src` tai vaihtoehtoisesti `srcabs`. Loput ovat lisäominaisuuksia. Eli kuvan saa näkyviin myös pelkällä:
 ```
 {% include image.html src="kynä_ja_kumi.jpg" %}
-
+```
 
 # No entä videot?
 
