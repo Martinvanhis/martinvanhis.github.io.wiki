@@ -14,7 +14,7 @@ Verkkosivusto on projekti nimeltä [martinvanhis.github.io](https://github.com/M
 nimenä on verkkosivuston osoite.
 
 Projektin sisältö koostuu useammasta kansiosta ja tiedostosta. Aina kun näitä tiedostoja muokataan, järjestelmä julkaisee hetken päästä
-muokatun version verkkosivustosta.
+muokatun version verkkosivustosta. **Muokkauksen jälkeen kestää hetki ennen kuin ne näkyvät verkkosivulla.**
 
 # Mitä nuo kaikki tiedostot ovat?
 
