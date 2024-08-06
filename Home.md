@@ -24,7 +24,7 @@ Sivujen muokkaamiseen tarvitaan:
 
 Organisaation etusivu on osoitteessa https://github.com/orgs/Martinvanhis/ ja sillä kohdasta "People" käyttäjä, jolla on "owner"-rooli, pääsee kutsumaan muita käyttäjiä mukaan organisaatioon.
 
-![kuva](https://github.com/user-attachments/assets/b89078d6-07b5-4863-89c5-d903c04b6407)
+![kuva](https://github.com/user-attachments/assets/13a31f7c-bce0-4c9b-8d14-5abc5d201d7f)
 
 Napilla "Invite member" pääsee hakemaan käyttäjätunnuksia ja kutsumaan organisaation jäseneksi. Mahdollisia rooleja ovat "owner" ja "member". Näistä "ownerilla" on laajemmat oikeudet muun muassa hyväksyä uusia jäseniä.
 
