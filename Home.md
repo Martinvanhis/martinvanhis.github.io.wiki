@@ -1,4 +1,4 @@
-## Martin vanhiksen webbisivut
+# Martin vanhiksen webbisivut
 
 Tämä on ohje Turun Martin koulun vanhempainyhdistyksen webbisivujen muokkaamiseen ja ylläpitoon. Sivusto löytyy osoitteesta
 [martinvanhis.github.io](https://martinvanhis.github.io).
@@ -7,7 +7,7 @@ Sivusto koostuu kahdesta osasta:
 - [Itse verkkosivut](https://martinvanhis.github.io), joita sivustolla käyvät voivat lukea.
 - [Ylläpitonäkymä](https://github.com/Martinvanhis/martinvanhis.github.io), jossa vanhiksen aktiivit, joilla on käyttöoikeudet, voivat muokata sivustoa.
 
-## Miten sivuston muokkaaminen toimii?
+# Miten sivuston muokkaaminen toimii?
 
 Vanhiksella on Github-palvelussa oma organisaatio, [Martinvanhis](https://github.com/Martinvanhis), jonka alla voi olla useita projekteja.
 Verkkosivusto on projekti nimeltä [martinvanhis.github.io](https://github.com/Martinvanhis/martinvanhis.github.io), eli projektin
@@ -16,12 +16,14 @@ nimenä on verkkosivuston osoite.
 Projektin sisältö koostuu useammasta kansiosta ja tiedostosta. Aina kun näitä tiedostoja muokataan, järjestelmä julkaisee hetken päästä
 muokatun version verkkosivustosta.
 
-## Mitä nuo kaikki tiedostot ovat?
+# Mitä nuo kaikki tiedostot ovat?
 
 Aivan. Projektissa on paljon tiedostoja. Osa tiedostoista määrittelee, miltä verkkosivusto näyttää ja miten se toimii. Osa puolestaan
-on itse sivuston sisältöä, tekstiä ja kuvia, eli sivuja. Lyhyesti seuraavasti.
+on itse sivuston sisältöä, tekstiä ja kuvia, eli sivuja.
 
-**Sivuston sisältö** (Eli ne tiedostot, joita haluat muokata.)
+# Mitä sivuja uskallan muokata?
+
+**Sisältöä**, eli niitä tiedostoja, joita haluat muokata, ovat:
 - `index.md` on verkkosivuston etusivu. Sivun alussa on tekstiä, videota yms. Loppuun tulee automaattisesti lista blogi-postauksista.
 - `johtokunta.md`-sivu luettelee johtokunnan jäsenet. Sivun alussa on tekstiä ja lopussa "koodia", joka näyttää automaattisesti listan johtokunnan jäsenistä. **Koodia ei kannata muuttaa.**
 - `materiaalit.md` on sivu, jonne voi koota linkkejä erilaisiin materiaalitiedostoihin, joita halutaan jakaa vanhemmille. Esimerkiksi ohje luokkatilin avaamiseen.
@@ -38,8 +40,11 @@ on itse sivuston sisältöä, tekstiä ja kuvia, eli sivuja. Lyhyesti seuraavast
 - `tiedostot`-kansiossa on muita tiedostoja, joihin voi linkittää. Esimerkiksi nuo `materiaalit.md`-sivulla luetellut.
 
 
-**Sivuston ulkoasu** 
-(Teknisiä juttuja. Näitä ei kannata muuttaa, ellei tiedä, mitä on tekemässä.)
+# Mitä nuo loput sitten ovat?
+
+Loput ovat **sivuston ulkoasua** määritteleviä teknisiä juttuja. Näitä ei kannata muuttaa, ellei tiedä, mitä on tekemässä.
+Näitä voi olla tarvetta muokata, jos halutaan muuttaa sivuston ulkoasua ja asettelua. Esimerkiksi taustakuvaa, värejä, fonttikokoja jne.
+
 - `_includes`-kansiossa on sivulla näkyvien osien määrittelyitä.
 - `_layouts`-kansiossa määritellään pohjat eri tyyppisille sivuille (sivut, blogi-postaukset,...)
 - `_sass`-kansiossa ovat ulkoasun tyylittelyt. (Tekstien koot ja värit, kuvien asettelut, otsikoiden tyylit yms.)
@@ -48,3 +53,29 @@ on itse sivuston sisältöä, tekstiä ja kuvia, eli sivuja. Lyhyesti seuraavast
 - `404.html` on sivu, joka näytetään, kun pyydettyä sivua ei löydy.
 - `README.md` on projektin tiedostoluettelon alla näkyvä ohjeteksti.
 - `_config.yml` määrittelee, miten järjestelmä julkaisee näistä kaikista tiedostoista verkkosivuston.
+
+# Miten muokkaan sivua?
+
+Githubia jo ennestään käyttäneet nörtit tietävät omat keinonsa, mutta seuraavalla tavalla sivuja voi muokata sellainenkin,
+jota ei kiinnosta tutustua "koodaamiseen".
+
+**1. Avaa tiedosto**
+
+Avaa haluamasi `.md`-päätteinen tiedosto, joka edustaa sivua, jota haluat muokata. Esimerkiksi `_johtokunta`-kansion oma tiedostosi.
+Sivu näkyy, kuten kuvassa alla. Siinä näkyy aluksi taulukkona ns. "frontmatter", jossa voi olla joitain sivulle annettuja tietoja. Tässä tapauksessa `name`, joka on "Petri Salmela" ja `position`, joka on "jäsen". Näitä tietoja käytetään esimerkiksi, kun koostetaan `johtokunta`-sivu. Näitä käytetään myös esimerkiksi blogi-postauksissa päivämäärän merkitsemiseen.
+
+![kuva](https://github.com/user-attachments/assets/dcca67a8-8a88-4317-9962-e4832a8a836a)
+
+Oikeassa reunassa on kynä-kuvake, jota klikkaamalla pääsee muokkaamaan sivua.
+
+**2. Klikkaa kynää**
+
+Kun klikkaat kynää, sivun sisältö näkyy muokkaustilassa. Tässä tilassa "frontmatter" näkyy osiona, joka alkaa ja loppuu rivillä, jossa on kolme vaakaviivaa, `---`.
+
+![kuva](https://github.com/user-attachments/assets/6f06a225-92b6-4053-955a-a64d3b84f9cc)
+
+**3. Tee muokkaukset**
+
+**4. Tallenna muokkaukset**
+
+Tallentaminen tapahtuu vihreällä napilla, jossa lukee "Commit changes...". Tämä tarkoittaa suomeksi: "Toimeenpane muutokset". Jos jostain syystä haluatkin peruuttaa tekemäsi muutokset, klikkaa "Cancel changes".
