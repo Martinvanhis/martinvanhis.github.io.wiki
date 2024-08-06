@@ -79,3 +79,44 @@ Kun klikkaat kynää, sivun sisältö näkyy muokkaustilassa. Tässä tilassa "f
 **4. Tallenna muokkaukset**
 
 Tallentaminen tapahtuu vihreällä napilla, jossa lukee "Commit changes...". Tämä tarkoittaa suomeksi: "Toimeenpane muutokset". Jos jostain syystä haluatkin peruuttaa tekemäsi muutokset, klikkaa "Cancel changes".
+
+
+# Miten poistan sivun?
+
+Sivustolla voi olla ylimääräinen sivu, jonka haluat poistaa. Esimerkiksi henkilö, joka ei ole enää johtokunnassa. Tiedoston poistaminen tapahtuu seuraavasti:
+
+**Avaa poistettava tiedosto**
+
+Sivun oikeassa yläkulmassa on `···`-nappi, josta klikkaamalla aukeaa valikko. Valikossa on kohta "Delete file". Valitse se.
+
+![kuva](https://github.com/user-attachments/assets/317b529b-8d4f-44c3-bc89-7242f4b2e2f1)
+
+Järjestelmä näyttää vielä tällaisen varmistusnäkymän:
+
+![kuva](https://github.com/user-attachments/assets/9eb999bd-a217-4852-bfee-2ba7bea7ec2e)
+
+Vihreä "Commit changes..." -nappi toimeenpanee sivun poistamisen. "Cancel changes" -nappi puolestaan peruu muutoksen.
+Tämän jälkeen järjestelmä kysyy vielä yhden varmistuksen, johon voi kirjoittaa muutoksen kuvaukseksi esimerkiksi, miksi tiedosto on poistettu.
+
+![kuva](https://github.com/user-attachments/assets/f80bf0b8-1dfe-4b30-941b-b1b3d5918b79)
+
+
+# Miten lisään uuden sivun?
+
+Uusien sivujen lisääminen on myös oleellinen toiminto.
+
+**1. Avaa kansio**
+
+Avaa ensin kansio, johon haluat lisätä uuden tiedoston / sivun. Sivun oikean yläkulman `···`-valikosta löytyy nyt kohta "+ Create new file". Valitse se.
+
+![kuva](https://github.com/user-attachments/assets/ad8abd4b-30cd-4a28-8ce6-c61bd8dde809)
+
+**2. Anna tiedostolle nimi**
+
+Uudelle tiedostolle tarvitaan nimi. Kirjoita se kuvassa näkyvään kenttään. **Muista, että sivutiedostot päättyvät `.md`!**
+
+![kuva](https://github.com/user-attachments/assets/7e3d2859-ad5f-4985-b0af-d0865b30cdba)
+
+**3. Kirjoita tiedoston sisältö ja tallenna**
+
+Kirjoita sivun sisältö ja tallenna painamalla "Commit changes...".
