@@ -163,3 +163,24 @@ Lisää tiedosto tai tiedostot joko raahaamalla tai valitsemalla laitteeltasi. "
 ![kuva](https://github.com/user-attachments/assets/af679193-013d-41a8-9200-dd22b487bc04)
 
 
+# Miten lisään blogi-merkinnän?
+
+Kaikki blogi-postaukset ovat kansiossa `_posts`. Uuden postauksen voi tehdä luomalla tuohon kansioon uuden tiedoston ja se ilmestyy automaattisesti näkyviin etusivun luetteloon.
+
+Blogi-postauksille ominaista on päivämäärä, jolloin ne on luotu. Päivämäärä onkin niiden tiedostonimissä sekä tiedoston alussa olevassa "frontmatterissa". Tiedostonimestä muodostuu suoraan postauksen osoite. Esimerkiksi kansiossa olevan tiedoston `2021-11-28-menninkäisjahti.md`
+osoitteeksi tulee `https://martinvanhis.github.io/2021/11/28/menninkäisjahti.html`.
+
+Kunkin postauksen alkuun tulee "frontmatter", eli `---`-riveillä eroteltu osio, joka kertoo järjestelmälle, että sivun asettelu on blogi-postauksen mukainen, sivulla näytettävän otsikon, päivämäärän sekä asiatunnisteet. Postauksen alku näyttää esimerkiksi tältä:
+
+```
+---
+layout: post
+title:  "Martin Menninkäisjahti oli menestys"
+date:   2021-11-28 19:30:00 +0200
+tags:   tapahtuma marrasmartti menninkäisjahti
+---
+
+
+Vanhis järjesti jo toisen kerran syksyisen heijastintapahtuman, **Martin Menninkäisjahdin**,
+ja tapahtuma oli viime kerran tapaan menestys!
+```
