@@ -16,6 +16,20 @@ nimenä on verkkosivuston osoite.
 Projektin sisältö koostuu useammasta kansiosta ja tiedostosta. Aina kun näitä tiedostoja muokataan, järjestelmä julkaisee hetken päästä
 muokatun version verkkosivustosta. **Muokkauksen jälkeen kestää hetki ennen kuin ne näkyvät verkkosivulla.**
 
+# Kuka sivuja voi muokata?
+
+Sivujen muokkaamiseen tarvitaan:
+- Käyttäjätunnus Github-palveluun.
+- Käyttäjätunnus pitää olla lisättynä "Martinvanhis"-organisaatioon sopivalla roolilla, jolla on oikeudet.
+
+Organisaation etusivu on osoitteessa https://github.com/orgs/Martinvanhis/ ja sillä kohdasta "People" käyttäjä, jolla on "owner"-rooli, pääsee kutsumaan muita käyttäjiä mukaan organisaatioon.
+
+![kuva](https://github.com/user-attachments/assets/b89078d6-07b5-4863-89c5-d903c04b6407)
+
+Napilla "Invite member" pääsee hakemaan käyttäjätunnuksia ja kutsumaan organisaation jäseneksi. Mahdollisia rooleja ovat "owner" ja "member". Näistä "ownerilla" on laajemmat oikeudet muun muassa hyväksyä uusia jäseniä.
+
+![kuva](https://github.com/user-attachments/assets/eaa48d32-708d-4a3d-a05c-6f62f560c2e4)
+
 # Mitä nuo kaikki tiedostot ovat?
 
 Aivan. Projektissa on paljon tiedostoja. Osa tiedostoista määrittelee, miltä verkkosivusto näyttää ja miten se toimii. Osa puolestaan
