@@ -54,6 +54,12 @@ Näitä voi olla tarvetta muokata, jos halutaan muuttaa sivuston ulkoasua ja ase
 - `README.md` on projektin tiedostoluettelon alla näkyvä ohjeteksti.
 - `_config.yml` määrittelee, miten järjestelmä julkaisee näistä kaikista tiedostoista verkkosivuston.
 
+# Missä muodossa sivujen sisällöt ovat?
+
+Sivujen sisältö on kirjoitettu mahdollisimman yksinkertaisesti Markdown-tekstinä. Lue [tarkemmat ohjeet erilliseltä sivulta](Markdown).
+Tavoitteena on, ettei kirjoittajan tarvitse miettiä fonttikokoja yms. vaan voi vain kirjoittaa otsikoita, tekstiä, luetteloita sekä
+korostaa tekstiä lihavoinnilla ja linkeillä. Myös kuvia ja Youtube-videoita voi lisätä tekstin sekaan.
+
 # Miten muokkaan sivua?
 
 Githubia jo ennestään käyttäneet nörtit tietävät omat keinonsa, mutta seuraavalla tavalla sivuja voi muokata sellainenkin,
@@ -122,3 +128,24 @@ Uudelle tiedostolle tarvitaan nimi. Kirjoita se kuvassa näkyvään kenttään. 
 Kirjoita sivun sisältö ja tallenna painamalla "Commit changes...". Tallennuksessa kysytään taas vapaaehtoinen viesti / kuvaus muutokselle.
 
 ![kuva](https://github.com/user-attachments/assets/ec5c2321-c5a5-47a6-ad80-8247a9c547b7)
+
+# Miten lisään kuvia tai ladattavia tiedostoja?
+
+Kuvien ja muiden tiedostojen, esimerkiksi pdf-dokumenttien, lisääminen tapahtuvat molemmat samalla tavalla. Erona on vain se, että kuvat on tarkoitus laittaa `kuvat`-kansioon ja muut tiedostot `tiedostot`-kansioon.
+
+**1. Avaa kansio**
+
+Avaa kansio, johon haluat lisätä tiedoston. Esimerkiksi `kuvat`-kansio.
+
+**2. Lähetä tiedosto**
+
+Kansion oikeassa yläkulmassa on taas `···`-valikko, jossa on valinta "Upload files". Valitse se.
+
+
+![kuva](https://github.com/user-attachments/assets/a9b138cb-b36f-4f88-ba4e-d1bd3c034742)
+
+Lisää tiedosto tai tiedostot joko raahaamalla tai valitsemalla laitteeltasi. "Commit changes" suorittaa taas muutokset, eli lisää tiedostot kansioon. Tämänkin muutoksen yhteyteen voi lisätä tekstimuotoisen viestin / kuvauksen, mitä on tehty.
+
+![kuva](https://github.com/user-attachments/assets/af679193-013d-41a8-9200-dd22b487bc04)
+
+
