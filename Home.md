@@ -119,4 +119,6 @@ Uudelle tiedostolle tarvitaan nimi. Kirjoita se kuvassa näkyvään kenttään. 
 
 **3. Kirjoita tiedoston sisältö ja tallenna**
 
-Kirjoita sivun sisältö ja tallenna painamalla "Commit changes...".
+Kirjoita sivun sisältö ja tallenna painamalla "Commit changes...". Tallennuksessa kysytään taas vapaaehtoinen viesti / kuvaus muutokselle.
+
+![kuva](https://github.com/user-attachments/assets/ec5c2321-c5a5-47a6-ad80-8247a9c547b7)
